@@ -1,0 +1,3 @@
+<resources>
+    <style name="Theme.ToDoList" parent="android:Theme.Material.Light.NoActionBar" />
+</resources>
